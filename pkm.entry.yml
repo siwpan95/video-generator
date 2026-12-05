@@ -1,0 +1,12 @@
+# 知识资产声明 —— video-generator 仓（S4 收尾：最小声明，README 即唯一资产）
+schema: pkm/entry/v0
+repo: video-generator
+role: 结合 `draw/effects/` 和 `pywallpaper/effects/` 两个项目的共计 **9685 个
+owner: SIWPAN
+assets:
+  - path: README.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
